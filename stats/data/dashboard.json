@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-11-29T12:11:59.356974Z",
+  "capturedAt": "2026-11-30T13:59:24.148512Z",
   "repository": {
     "fullName": "syb-illin/LogicLyrics",
     "url": "https://github.com/syb-illin/LogicLyrics",
@@ -12,8 +12,8 @@
     "openIssues": 1
   },
   "downloads": {
-    "app": 17,
-    "allAssets": 33
+    "app": 18,
+    "allAssets": 34
   },
   "releases": [
     {
@@ -22,8 +22,8 @@
       "publishedAt": "2026-08-02T17:01:23Z",
       "url": "https://github.com/syb-illin/LogicLyrics/releases/tag/v2.5.1",
       "prerelease": false,
-      "appDownloads": 7,
-      "allAssetDownloads": 8,
+      "appDownloads": 8,
+      "allAssetDownloads": 9,
       "assets": [
         {
           "name": "LogicLyrics-macOS-source.zip",
@@ -39,7 +39,7 @@
         },
         {
           "name": "LogicLyrics.app.zip",
-          "downloads": 7,
+          "downloads": 8,
           "size": 1779556,
           "url": "https://github.com/syb-illin/LogicLyrics/releases/download/v2.5.1/LogicLyrics.app.zip"
         },
@@ -3243,6 +3243,28 @@
         "openIssues": 1,
         "releases": {
           "v2.5.1": 7,
+          "v2.5.0": 1,
+          "v2.4.0": 0,
+          "v2.3.0": 1,
+          "v2.2.5": 2,
+          "v2.2.4": 2,
+          "v2.2.3": 1,
+          "v2.2.2": 1,
+          "v2.2.1": 1,
+          "v2.2.0": 1
+        }
+      },
+      {
+        "date": "2026-11-30",
+        "capturedAt": "2026-11-30T13:59:24.148512Z",
+        "appDownloads": 18,
+        "allAssetDownloads": 34,
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 1,
+        "releases": {
+          "v2.5.1": 8,
           "v2.5.0": 1,
           "v2.4.0": 0,
           "v2.3.0": 1,
