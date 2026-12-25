@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "capturedAt": "2026-12-24T10:41:54.000619Z",
+  "capturedAt": "2026-12-25T10:48:47.585762Z",
   "repository": {
     "fullName": "syb-illin/LogicLyrics",
     "url": "https://github.com/syb-illin/LogicLyrics",
@@ -3763,6 +3763,28 @@
       {
         "date": "2026-12-24",
         "capturedAt": "2026-12-24T10:41:54.000619Z",
+        "appDownloads": 19,
+        "allAssetDownloads": 35,
+        "stars": 1,
+        "forks": 0,
+        "watchers": 0,
+        "openIssues": 1,
+        "releases": {
+          "v2.5.1": 9,
+          "v2.5.0": 1,
+          "v2.4.0": 0,
+          "v2.3.0": 1,
+          "v2.2.5": 2,
+          "v2.2.4": 2,
+          "v2.2.3": 1,
+          "v2.2.2": 1,
+          "v2.2.1": 1,
+          "v2.2.0": 1
+        }
+      },
+      {
+        "date": "2026-12-25",
+        "capturedAt": "2026-12-25T10:48:47.585762Z",
         "appDownloads": 19,
         "allAssetDownloads": 35,
         "stars": 1,
